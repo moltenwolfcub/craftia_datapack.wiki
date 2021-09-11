@@ -8,3 +8,7 @@
 - - Shop
 - - Uses
 - Ranks
+- - OG rank
+- - Hat Rank
+- - Developer rank
+- Uninstall
