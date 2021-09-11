@@ -1,4 +1,4 @@
-# Welcome to the Craftia Datapack wiki!
+# Welcome to the Craftia Datapack wiki! (Currently a WIP)
 
 ## This is where you can get help on how any of the features in the datapack work.
 ### Pages:
